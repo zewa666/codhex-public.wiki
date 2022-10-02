@@ -2,7 +2,7 @@
 ![codhex-menu](https://user-images.githubusercontent.com/2861414/193467144-ccf7a260-859d-4b8b-96fc-90b1c75793b4.png)
 
 In the menu you can either start a new game, or resume a previously played one. The game is auto-saved after every turn.
-Additionally, you can enter the documentation (as you most likely already did) by clicking the question mark button. Last but not least, clicking on the globe button, opens up the map editor to create your own boards.
+Additionally, you can enter the documentation (as you most likely already did) by clicking the question mark button. Last but not least, clicking on the globe button, opens up the [map editor](https://github.com/zewa666/codhex-public/wiki/Editor) to create your own boards.
 
 # The Game UI
 
