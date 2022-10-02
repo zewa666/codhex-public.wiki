@@ -1,3 +1,9 @@
+# The Menu
+![codhex-menu](https://user-images.githubusercontent.com/2861414/193467144-ccf7a260-859d-4b8b-96fc-90b1c75793b4.png)
+
+In the menu you can either start a new game, or resume a previously played one. The game is auto-saved after every turn.
+Additionally, you can enter the documentation (as you most likely already did) by clicking the question mark button. Last but not least, clicking on the globe button, opens up the map editor to create your own boards.
+
 # The Game UI
 
 ![codhex-intro](https://user-images.githubusercontent.com/2861414/191815957-993744f7-a20a-4860-9513-89fa2c321fca.png)
@@ -11,8 +17,3 @@ Moving around the map is in true turn based manner done by one field at a time f
 Income is generated every turn with every uncultivated tile, which is indicated by pink fields. You claim those tiles by stepping onto them with your player character. Additionally buildings can be constructed, such as a mine (11) or farm (13) to amplify your income.
 
 Power tiles (12) are tiles you can control by placing one of your units on them. The left section (14) will indicate the number of manned and uncultivated tiles. When all power tiles are manned, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
-
-# The Menu
-![codhex-menu](https://user-images.githubusercontent.com/2861414/191818713-f260d2a0-2ea6-4687-ba8c-3984ff140f98.png)
-
-In the menu you can either start a new game, or resume a previously played one. The game is auto-saved after every turn.
