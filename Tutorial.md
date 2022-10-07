@@ -6,7 +6,8 @@ Additionally, you can enter the documentation (as you most likely already did) b
 
 # The Game UI
 
-![codhex-intro](https://user-images.githubusercontent.com/2861414/191815957-993744f7-a20a-4860-9513-89fa2c321fca.png)
+![codhex-intro](https://user-images.githubusercontent.com/2861414/194637003-2fb2e349-cfc7-48e1-929f-1dfc71282e49.png)
+
 
 The game UI is divided in different sections. On the right hand side you'll find the current turn indicator and the next turn button (1). Below, your current gold income and upkeep (2) are shown, followed by your currently owned gold (3). Finally at the bottom (4) you can buy new units, or disband the currently selected one except if it's the player character (5).
 
@@ -17,3 +18,12 @@ Moving around the map is in true turn based manner done by one field at a time f
 Income is generated every turn with every uncultivated tile, which is indicated by pink fields. You claim those tiles by stepping onto them with your player character. Additionally buildings can be constructed, such as a mine (11) or farm (13) to amplify your income.
 
 Power tiles (12) are tiles you can control by placing one of your units on them. The left section (14) will indicate the number of manned and uncultivated tiles. When all power tiles are manned, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
+
+# Fortifying units
+A unit can be fortified in order to gain a positive battle modifier as well as to set units you don't want to move to a rest. This means, as long as one non-fortified unit is available, all the other units will be skipped automatically and the next turn auto applied. You do so by either hitting the hotkey <kbd>F</kbd> or performing a downward swipe on mobile. Additionally, pressing the shield button (14) will start the fortification of the currently selected unit. 
+
+You can notice fortified units by the shield icon next to their portrait:
+
+![fortified_unit](https://user-images.githubusercontent.com/2861414/194637405-9d0c9b76-9f57-4f27-9562-29d62993b87a.png)
+
+In order to turn off the fortification, simply click/tap the unit.
