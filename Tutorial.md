@@ -20,7 +20,7 @@ Income is generated every turn with every uncultivated tile, which is indicated 
 Power tiles (12) are tiles you can control by placing one of your units on them. The left section (14) will indicate the number of manned and uncultivated tiles. When all power tiles are manned, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
 
 # Fortifying units
-A unit can be fortified in order to gain a positive battle modifier as well as to set units you don't want to move to a rest. This means, as long as one non-fortified unit is available, all the other units will be skipped automatically and the next turn auto applied. You do so by either hitting the hotkey <kbd>F</kbd> or performing a downward swipe on mobile. Additionally, pressing the shield button (14) will start the fortification of the currently selected unit. 
+A unit can be fortified in order to gain a positive battle modifier as well as to set units you don't want to move to a rest. This means, as long as one non-fortified unit is available, all the other units will be skipped automatically and the next turn auto applied. You do so by either hitting the hotkey <kbd>F</kbd> or pressing the shield button (14), which will start the fortification of the currently selected unit. 
 
 You can notice fortified units by the shield icon next to their portrait:
 
