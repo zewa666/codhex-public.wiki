@@ -31,7 +31,8 @@ A unit can be fortified in order to gain a positive battle modifier as well as t
 
 You can notice fortified units by the shield icon next to their portrait:
 
-![fortified_unit](https://user-images.githubusercontent.com/2861414/194637405-9d0c9b76-9f57-4f27-9562-29d62993b87a.png)
+![codhex-fortified](https://user-images.githubusercontent.com/2861414/198124541-16d5a1e6-ba71-41b9-a547-e6ba01ed5a01.png)
+
 
 In order to turn off the fortification, simply click/tap the unit.
 
