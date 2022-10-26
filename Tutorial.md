@@ -1,10 +1,10 @@
-# The Menu
+## The Menu
 ![codhex-menu](https://user-images.githubusercontent.com/2861414/193467144-ccf7a260-859d-4b8b-96fc-90b1c75793b4.png)
 
 In the menu you can either start a new game, or resume a previously played one. The game is auto-saved after every turn.
 Additionally, you can enter the documentation (as you most likely already did) by clicking the question mark button. Last but not least, clicking on the globe button, opens up the [map editor](https://github.com/zewa666/codhex-public/wiki/Editor) to create your own boards.
 
-# The Game UI
+## The Game UI
 
 ![codhex-intro](https://user-images.githubusercontent.com/2861414/194637003-2fb2e349-cfc7-48e1-929f-1dfc71282e49.png)
 
@@ -19,7 +19,7 @@ Income is generated every turn with every uncultivated tile, which is indicated 
 
 Power tiles (12) are tiles you can control by placing one of your units on them. The left section (14) will indicate the number of manned and uncultivated tiles. When all power tiles are manned, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
 
-# Fortifying units
+## Fortifying units
 A unit can be fortified in order to gain a positive battle modifier as well as to set units you don't want to move to a rest. This means, as long as one non-fortified unit is available, all the other units will be skipped automatically and the next turn auto applied. You do so by either hitting the hotkey <kbd>F</kbd> or pressing the shield button (14), which will start the fortification of the currently selected unit. 
 
 You can notice fortified units by the shield icon next to their portrait:
@@ -27,3 +27,8 @@ You can notice fortified units by the shield icon next to their portrait:
 ![fortified_unit](https://user-images.githubusercontent.com/2861414/194637405-9d0c9b76-9f57-4f27-9562-29d62993b87a.png)
 
 In order to turn off the fortification, simply click/tap the unit.
+
+## Leveraging highground
+You'll notice some tiles as well as all mountains/mines are placed on a high ground. Units and Monsters being attacked uphill or attacking downhill will gain a positive attack modifier.
+
+![codhex-highground](https://user-images.githubusercontent.com/2861414/197959751-a232ee49-2061-4548-b669-c1672165e09b.png)
