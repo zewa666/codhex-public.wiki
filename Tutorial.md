@@ -6,7 +6,7 @@ Additionally, you can enter the documentation (as you most likely already did) b
 
 ## The Game UI
 
-![codhex-intro](https://user-images.githubusercontent.com/2861414/197963768-b7697da0-4465-4227-8405-f27be4b0f91e.png)
+![codhex-intro](https://user-images.githubusercontent.com/2861414/199574547-86bd363d-8998-48ab-9abf-fd4eb35dad07.png)
 
 
 The game UI is divided in different sections. On the right hand side you'll find the current turn indicator and the next turn button. Below, your current gold income and upkeep are shown, followed by your currently owned gold. Finally at the bottom, you can buy new units, or disband the currently selected one except if it's the player character.
@@ -40,3 +40,10 @@ In order to turn off the fortification, simply click/tap the unit.
 You'll notice some tiles as well as all mountains/mines are placed on a high ground. Units and Monsters being attacked uphill or attacking downhill will gain a positive attack modifier.
 
 ![codhex-highground](https://user-images.githubusercontent.com/2861414/197959751-a232ee49-2061-4548-b669-c1672165e09b.png)
+
+## Bridges and Towers
+Using the Engineer unit, you can build bridges across water and towers that automatically attack close by enemies in the range of two tiles. You're limited to two of each per map.
+
+![codhex-engineer](https://user-images.githubusercontent.com/2861414/199574952-805a2f37-6609-4ce4-a1e4-5257744162b8.png)
+
+> Keep in mind, both bridge and tower cost upkeep and may be disbanded with lack of gold.
