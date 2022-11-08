@@ -47,3 +47,8 @@ Using the Engineer unit, you can build bridges across water and towers that auto
 ![codhex-engineer](https://user-images.githubusercontent.com/2861414/199574952-805a2f37-6609-4ce4-a1e4-5257744162b8.png)
 
 > Keep in mind, both bridge and tower cost upkeep and may be disbanded with lack of gold.
+
+## Sawmills
+Sawmills generate income and are cheap to build by the Engineer. You'll notice though that they can be placed only on specific tiles
+
+![codhex-building-dialog](https://user-images.githubusercontent.com/2861414/200672761-9a0b39b1-d9e2-4585-9e4f-012ba6ef8af3.png)
