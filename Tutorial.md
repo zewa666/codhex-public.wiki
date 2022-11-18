@@ -11,6 +11,10 @@ Additionally, you can enter the documentation (as you most likely already did) b
 
 The game UI is divided in different sections. On the right hand side you'll find the current turn indicator and the next turn button. Below, your current gold income and upkeep are shown, followed by your currently owned gold. Finally at the bottom, you can buy new units, or disband the currently selected one except if it's the player character.
 
+When clicking on either the income or upkeep icon you can toggle to detailed overview.
+
+![codhex-income-upkeep-overview](https://user-images.githubusercontent.com/2861414/202801753-e0f8d6a0-3f57-4267-84b1-737170748e7b.gif)
+
 You start out at your homebase (the fortress), where also new units will be spawned. Your enemies, the monsters, spawn in monster generators. Every couple of turns squishy slimes, horrific giant ants or cowardly goblin archers will enter the map and haunt you, your units or your buildings.
 
 ![codhex-homebase-monsters](https://user-images.githubusercontent.com/2861414/197965010-8c936800-199d-42ac-94e7-c2a116e7a428.png)
