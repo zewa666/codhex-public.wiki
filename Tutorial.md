@@ -26,7 +26,7 @@ Income is generated every turn with every uncultivated tile, which is indicated 
 
 ![codhex-farms-mines](https://user-images.githubusercontent.com/2861414/197965487-9ec56586-b76d-46e8-8543-4de3bca7d7fe.png)
 
-Power tiles are tiles you can control by placing one of your units on them. The left section will indicate the number of manned and uncultivated tiles. When all power tiles are manned, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
+Power tiles are tiles you can control by placing one of your units on them. The left section will indicate the number of occupied and uncultivated tiles. When all power tiles are occupied, monster generators become vulnerable and can be attacked by either your player or soldier units. Once all generators are destroyed, you're victorious and progress to the next level.
 
 ![codhex-powertiles](https://user-images.githubusercontent.com/2861414/197966024-40f0dac4-da05-4163-b00d-6b116a26068f.png)
 
